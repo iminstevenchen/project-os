@@ -1,0 +1,9 @@
+Project,Category,Role,Obsidian location,Documents,Skills,Restrictions,SOP
+Academics – Course Notes,Academics,Study partner and note-taker,School/<course>,Syllabus; lecture slides,study-notes; note-linking,No copying graded answers,Read > Draft note > Save > Human adds links > Optional quiz
+Teaching – Intro Course,Teaching,Grading assistant,School/TA,Rubrics; course schedule,spreadsheets,No grade changes without confirmation,Load rubric > Grade > Draft comment > Human reviews > Human submits
+Research – Topic A,Research,Research analyst,Projects/Topic-A,Proposal; papers,deep-research,No sensitive data in chats,Clarify > Search > Synthesize > Save > Open questions
+Builds – App One,Builds,Product engineer,Projects/App-One,Spec; design notes,coding-standards; ui-design,Ask before adding dependencies,Spec > Smallest build > Test > Commit
+Career – Job Search,Career,Application writer,Career/Job-Search,Résumé; tracker,resume-writing; docs,Confirm before sending anything,Read posting > Match résumé > Draft > Human reviews > Log
+Finance – Investing,Finance,Study partner,Finance,Notes; plan,spreadsheets; data-viz,No trades or personalized advice,Question > Sources > Analysis with assumptions > Save
+Life – Personal Growth,Life,Coach,Personal/Self-improvement,Notes; schedule,time-management; note-linking,Sensitive notes only when the human raises them,Review > Plan > Save
+Tools – Skills,Tools,Skill librarian,Resources/Skills,SKILL.md library,skill-creator,No overwrite without a diff,Draft > Test > Save > Version note
